@@ -1,0 +1,12 @@
+name: Test Workflow
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Echo greeting
+        run: echo "Hello from GitHub test"
